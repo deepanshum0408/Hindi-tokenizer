@@ -1,0 +1,49 @@
+enterprise_features:
+  context_length: 16384
+  devanagari_support: true
+  optimized_for_hindi: true
+  scalable_to_350gb: true
+  supports_long_sequences: true
+hindi_features:
+  devanagari_digits_support: true
+  hindi_punctuation_support: true
+  sanskrit_symbols_support: true
+  unicode_script_splitting: true
+model_max_length: 16384
+model_type: unigram
+normalize: true
+remove_extra_whitespaces: false
+special_tokens:
+  additional_special_tokens:
+  - ।
+  - ॥
+  - <mask>
+  - ॐ
+  - ॰
+  - ०
+  - १
+  - २
+  - ३
+  - ४
+  - ५
+  - ६
+  - ७
+  - ८
+  - ९
+  bos_token: <bos>
+  eos_token: <eos>
+  pad_token: <pad>
+  unk_token: <unk>
+tokenizer_type: sentencepiece
+training_config:
+  character_coverage: 0.9995
+  fixed_version: '2.0'
+  fixes_applied:
+  - removed_normalization_rule_name
+  - removed_incompatible_sentence_size_parameters
+  - removed_use_all_vocab_for_unigram_model
+  - enhanced_error_handling
+  - added_comprehensive_hindi_support
+  max_corpus_size_gb: 55.0
+  streaming_capable: true
+vocab_size: null
